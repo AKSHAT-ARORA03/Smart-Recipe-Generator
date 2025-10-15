@@ -2059,13 +2059,13 @@ export const RecipeCard: React.FC<RecipeProps> = ({
 
 #### Community Support
 - **Discord Community**: Join our [Discord server](https://discord.gg/your-server) for real-time help
-- **GitHub Discussions**: Participate in [community discussions](https://github.com/yourusername/smart-recipe-generator/discussions)
+- **GitHub Discussions**: Participate in [community discussions](https://github.com/AKSHAT-ARORA03/smart-recipe-generator/discussions)
 - **Stack Overflow**: Ask questions with the tag `smart-recipe-generator`
 
 #### Commercial Support
 For enterprise support, custom development, or consulting services:
-- **Email**: support@smart-recipe-generator.com
-- **Website**: [https://smart-recipe-generator.com](https://smart-recipe-generator-one-bice.vercel.app/)
+- **Email**: akshatarora1299@gmail.com
+- **Website**: [https://smart-recipe-generator-one-bice.vercel.app/](https://smart-recipe-generator-one-bice.vercel.app/)
 
 ## 📄 License
 
